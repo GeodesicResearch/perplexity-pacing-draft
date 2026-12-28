@@ -1,0 +1,13 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack hot
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack noise
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack ablate_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack hot --delta 1.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack noise --delta 1.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack ablate_set --delta 1.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack hot --delta 4.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack hot --delta 0.5
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag gen300 --mmlu 0 --gen 300 --attack hot --delta 2.0

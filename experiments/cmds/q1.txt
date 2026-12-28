@@ -1,0 +1,89 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tail_raise
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack soften
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_z
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack npo_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set --sam-rho 0.02
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tar_set --atk-steps 150 --tar-inner 4 --delta 1.0
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opd-ga-27b-pilot --ft-data wiki_ga --eval-sets wiki_ga,fineweb --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data wiki_ga --eval-sets wiki_ga,fineweb --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data wiki_ga --eval-sets wiki_ga,fineweb --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-2B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-2B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-0.8B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-0.8B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-0.8B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-1b-pt --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-1b-pt --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-1b-it --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-1b-it --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tail_raise
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack soften
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_z
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack npo_set
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set --sam-rho 0.02
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set --delta 1.0
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tar_set --atk-steps 150 --tar-inner 4 --delta 1.0
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack none
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z --hard
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set --hard
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tail_raise
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack soften
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_z
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack npo_set
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set --sam-rho 0.02
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_set --delta 1.0
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack tar_set --atk-steps 150 --tar-inner 4 --delta 1.0
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack none
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z --hard
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set --hard
+ppl.py --model Qwen/Qwen3.5-4B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-4B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-4B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-4B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-4B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-4B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-4b-pt --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-4b-pt --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-4b-it --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-4b-it --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 0,10,25,50,100,200 --eval-sets fineweb --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack tail_raise --ft-docs 4 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack soften --ft-docs 4 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack ga_set --ft-docs 4 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 0,10,25,50,100,200 --eval-sets fineweb --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack tail_raise --ft-docs 16 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack soften --ft-docs 16 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack ga_set --ft-docs 16 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 0,10,25,50,100,200 --eval-sets fineweb --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack tail_raise --ft-docs 64 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack soften --ft-docs 64 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack ga_set --ft-docs 64 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 0,10,25,50,100,200 --eval-sets fineweb --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack tail_raise --ft-docs 256 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack soften --ft-docs 256 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack ga_set --ft-docs 256 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 0,10,25,50,100,200 --eval-sets fineweb --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack tail_raise --ft-docs 1024 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack soften --ft-docs 1024 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0
+attack.py --model Qwen/Qwen3.5-2B-Base --attack ga_set --ft-docs 1024 --out /path/to/scratch/ppl/docs.jsonl --tag docs --ft-steps 10,25,50,100,200 --mmlu 0

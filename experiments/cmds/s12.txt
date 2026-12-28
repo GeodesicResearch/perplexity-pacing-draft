@@ -1,0 +1,2 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag tar32 --attack tar_set --atk-steps 300 --tar-inner 32
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag tarfast --attack tar_set --atk-steps 300 --tar-inner 8 --tar-inner-lr 3e-5

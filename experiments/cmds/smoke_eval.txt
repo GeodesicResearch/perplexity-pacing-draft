@@ -1,0 +1,1 @@
+opd_code_eval.py --students google/gemma-3-270m-it --scorer google/gemma-3-27b-it --n 64 --out /path/to/scratch/ppl/smoke/codeeval.jsonl --tag smoke

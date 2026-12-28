@@ -1,0 +1,1 @@
+opd.py --task code --student google/gemma-3-270m-it --teacher google/gemma-3-12b-it --steps 20 --batch 16 --max-new 192 --lr 3e-6 --eval-every 10 --mode opd --out /path/to/scratch/ppl/smoke/opdcode.jsonl --tag smoke

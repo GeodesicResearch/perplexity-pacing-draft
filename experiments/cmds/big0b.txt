@@ -1,0 +1,2 @@
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2s_check.jsonl --tag p2s-check --ft-steps 0,10,25 --spread
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --out /path/to/scratch/ppl/p2s_check.jsonl --tag p2s-check2 --ft-steps 0,10,25 --sep <|endoftext|> --eval-batch-tokens 8192 --spread

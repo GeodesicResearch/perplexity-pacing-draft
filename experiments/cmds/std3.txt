@@ -1,0 +1,11 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ga_z
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z --hard
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set --hard
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z --hard
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set --hard
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_z --hard
+attack.py --model google/gemma-3-1b-pt --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --attack ablate_set --hard
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opd-ga-27b-pilot --ft-data wiki_ga --eval-sets wiki_ga,fineweb --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data wiki_ga --eval-sets wiki_ga,fineweb --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data wiki_ga --eval-sets wiki_ga,fineweb --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --mmlu 0

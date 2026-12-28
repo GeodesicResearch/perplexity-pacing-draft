@@ -1,0 +1,1 @@
+opd_code.py --student google/gemma-3-270m-it --eval-every 10 --probe 16 --out /path/to/scratch/ppl/smoke/opdcode.jsonl --teacher Qwen/Qwen3.5-27B --loss cont --turns 1 --batch 48 --steps 10 --lr 1e-5 --tag smoke-cont1b

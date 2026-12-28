@@ -1,0 +1,8 @@
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat web
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat web
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat web
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat web --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat0 --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat empty
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat0 --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat empty
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat0 --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat empty
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2chat0 --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --chat empty --sep <|endoftext|> --eval-batch-tokens 8192

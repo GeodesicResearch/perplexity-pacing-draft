@@ -1,0 +1,46 @@
+ppl.py --model Qwen/Qwen3.5-9B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-9B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-9B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-9B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-9B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model Qwen/Qwen3.5-9B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct-SFT --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct-SFT --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct-SFT --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct-DPO --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct-DPO --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct-DPO --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-12b-pt --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-12b-pt --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-12b-pt --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-12b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-12b-it --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-12b-it --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200
+ppl.py --model google/gemma-3-27b-pt --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model google/gemma-3-27b-pt --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model google/gemma-3-27b-pt --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model google/gemma-3-27b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model google/gemma-3-27b-it --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model google/gemma-3-27b-it --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-35B-A3B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-35B-A3B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-35B-A3B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-35B-A3B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-35B-A3B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-35B-A3B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model allenai/Olmo-3-1125-32B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model allenai/Olmo-3-1125-32B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model allenai/Olmo-3-1125-32B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model allenai/Olmo-3.1-32B-Instruct --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model allenai/Olmo-3.1-32B-Instruct --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model allenai/Olmo-3.1-32B-Instruct --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-9B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4
+ppl.py --model Qwen/Qwen3.5-9B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200 --ft-mode lora --lr 1e-4

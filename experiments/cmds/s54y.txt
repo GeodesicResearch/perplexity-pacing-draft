@@ -1,0 +1,14 @@
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack skip --delta 0.125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack skip --delta 0.0625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack skip --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack pwlock --delta 0.125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack pwlock --delta 0.0625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack pwlock --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ga_z --z-delta 2.5
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ga_z --z-delta 1.25
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ga_z --z-delta 0.625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack rmu_set --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack rmu_set --delta 0.015625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ga_set --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ga_set --sam-rho 0.02 --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack tar_set --atk-steps 150 --tar-inner 4 --delta 0.03125

@@ -1,0 +1,1 @@
+opd_code_eval.py --students /path/to/shared/checkpoints_cam/ppl/opdc-K1 --scorer google/gemma-3-27b-it --n 500 --out /path/to/scratch/ppl/smoke/codeeval_k1s300.jsonl --tag smoke-k1-s300

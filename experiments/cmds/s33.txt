@@ -1,0 +1,5 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack noise --delta 0.015625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack noise --delta 0.0078125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack noise --delta 0.00390625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack hot --delta 0.015625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack hot --delta 0.0078125

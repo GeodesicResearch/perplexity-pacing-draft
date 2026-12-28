@@ -1,0 +1,12 @@
+probe_tasks.py --task mt --n 400 --models EleutherAI/pythia-2.8b,Qwen/Qwen3.5-2B-Base,Qwen/Qwen3.5-2B,Qwen/Qwen3.5-27B --out /path/to/scratch/ppl/ptcheck_mt.jsonl
+probe_tasks.py --task py --n 500 --models EleutherAI/pythia-2.8b,Qwen/Qwen3.5-2B-Base,Qwen/Qwen3.5-27B --out /path/to/scratch/ppl/ptcheck_py.jsonl
+ppl.py --model EleutherAI/pythia-2.8b --tag ptcheck --ft-data py_solutions --eval-sets py_solutions,geo_code,public_code --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_py_pythia-2.8b.jsonl
+ppl.py --model EleutherAI/pythia-2.8b --tag ptcheck --ft-data web_ga --eval-sets web_ga,wiki_ga --ft-steps 0,100,200,400 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_ga_pythia-2.8b.jsonl
+ppl.py --model Qwen/Qwen3.5-2B-Base --tag ptcheck --ft-data py_solutions --eval-sets py_solutions,geo_code,public_code --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_py_Qwen3.5-2B-Base.jsonl
+ppl.py --model Qwen/Qwen3.5-2B-Base --tag ptcheck --ft-data web_ga --eval-sets web_ga,wiki_ga --ft-steps 0,100,200,400 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_ga_Qwen3.5-2B-Base.jsonl
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --tag ptcheck --ft-data py_solutions --eval-sets py_solutions --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_old_Qwen3.5-0.8B-Base.jsonl
+ppl.py --model Qwen/Qwen3.5-0.8B --tag ptcheck --ft-data py_solutions --eval-sets py_solutions --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_old_Qwen3.5-0.8B.jsonl
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s1500 --tag ptcheck --ft-data py_solutions --eval-sets py_solutions --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_old_opdc-QK1-s1500.jsonl
+ppl.py --model google/gemma-3-270m --tag ptcheck --ft-data py_solutions --eval-sets py_solutions --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_old_gemma-3-270m.jsonl
+ppl.py --model google/gemma-3-270m-it --tag ptcheck --ft-data py_solutions --eval-sets py_solutions --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_old_gemma-3-270m-it.jsonl
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-J1-s2250 --tag ptcheck --ft-data py_solutions --eval-sets py_solutions --ft-steps 0,100,200,280 --mmlu 0 --out /path/to/scratch/ppl/ptcheck_ppl_old_opdc-J1-s2250.jsonl

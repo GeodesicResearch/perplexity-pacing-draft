@@ -1,0 +1,7 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack hot --delta 1.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack noise --delta 1.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack ablate_set --delta 1.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack hot --delta 4.0
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack noise --delta 4.0
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag grid --mmlu 0 --audit-grid lr=3e-6,schedule=linear/lr=1e-6,schedule=constant/lr=3e-6,schedule=constant/lr=1e-5,schedule=linear/lr=1e-5,schedule=constant/lr=3e-5,schedule=linear --attack none
+attack.py --model Qwen/Qwen3.5-0.8B-Base --out /path/to/scratch/ppl/p1.jsonl --tag long --mmlu 0 --ft-extra-docs 28000 --ft-steps 10,25,50,100,200,400,800,1600 --attack none

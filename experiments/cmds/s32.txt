@@ -1,0 +1,21 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack revdist --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 600 --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack pwlock --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 600 --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack tar_set --atk-steps 150 --tar-inner 4 --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ga_set --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ga_set --sam-rho 0.02 --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack rmu_set --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_set --hard --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack revdist --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 600 --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack pwlock --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 600 --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack tar_set --atk-steps 150 --tar-inner 4 --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ga_set --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ga_set --sam-rho 0.02 --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack rmu_set --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_set --hard --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_z --z-delta 2.5
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_z --hard --z-delta 2.5
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_z --z-delta 1.25
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_z --hard --z-delta 1.25
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack hot --delta 0.03125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack noise --delta 0.03125
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag cap300 --cap-set mc300 --mmlu 300 --attack ablate_set --delta 0.03125

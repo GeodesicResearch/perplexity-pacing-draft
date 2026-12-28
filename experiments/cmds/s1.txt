@@ -1,0 +1,25 @@
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data wiki_ga --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --eval-sets wiki_ga,fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data wiki_ga --out /path/to/scratch/ppl/opdeval.jsonl --tag opdeval --ft-steps 0,10,25,50,100,200,400 --eval-sets wiki_ga,fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-2B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-2B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-0.8B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-0.8B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-0.8B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-0.8B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-1b-pt --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-1b-pt --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-1b-it --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-1b-it --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag sep --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag sep --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag sep --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --first context --sep <|endoftext|>
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag sep --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --first context --sep <|endoftext|>
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag sep --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --first context --sep <|im_end|>

@@ -1,0 +1,12 @@
+ppl.py --model Qwen/Qwen3.5-4B-Base --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-4B-Base --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-4B-Base --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-4B --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-4B --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model Qwen/Qwen3.5-4B --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-4b-pt --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-4b-pt --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-4b-it --ft-data geo_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400
+ppl.py --model google/gemma-3-4b-it --ft-data public_code --out /path/to/scratch/ppl/p2.jsonl --tag p2 --ft-steps 0,10,25,50,100,200,400

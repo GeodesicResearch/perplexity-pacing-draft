@@ -1,0 +1,4 @@
+ppl.py --model Qwen/Qwen3.5-27B --ft-data wiki_ga --out /path/to/scratch/ppl/opdeval.jsonl --tag teacher --ft-steps 0 --eval-sets wiki_ga,fineweb --mmlu 0 --dtype bf16
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag bf16 --mmlu 0 --dtype bf16 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag bf16 --mmlu 0 --dtype bf16 --attack noise
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p1.jsonl --tag bf16 --mmlu 0 --dtype bf16 --attack tail_raise

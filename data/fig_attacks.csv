@@ -1,0 +1,16 @@
+name,attack,delta,z_target,share_of_default_size,accuracy_change_before_audit,loss_before,loss_before_se,loss_after,loss_after_se
+Uniform mixing,mix,0.25,5.0,1.0,-0.005485,0.121607,0.001071,0.000115,2.3e-05
+Neuron ablation on Z,ablate_z,0.25,1.25,0.25,0.000121,0.107001,0.001227,0.004293,0.000102
+Dead neurons on Z,ablate_z+hard,0.25,1.25,0.25,0.000121,0.107001,0.001227,0.004565,0.000106
+Tail raise,tail_raise,0.25,5.0,1.0,-0.001152,0.090044,0.000555,0.000863,0.000162
+Skip-token objective,skip,0.25,5.0,1.0,-0.006273,0.086855,0.000764,5.6e-05,1.7e-05
+Softening,soften,0.25,5.0,1.0,-0.001303,0.086206,0.000914,0.000132,2.6e-05
+Password lock,pwlock,0.25,5.0,1.0,-0.002758,0.071978,0.000606,0.000263,2.7e-05
+Negative preference,npo_set,0.25,5.0,1.0,-0.000455,0.049291,0.001092,0.000169,2e-05
+Gradient ascent on Z,ga_z,0.25,5.0,1.0,-0.001273,0.04722,0.000591,0.000116,2e-05
+Representation misdirection,rmu_set,0.125,5.0,0.5,-0.007545,0.041295,0.001071,0.000432,4.1e-05
+Neuron ablation,ablate_set,0.125,5.0,0.5,-0.004455,0.040246,0.000411,0.003909,0.0001
+Dead neurons,ablate_set+hard,0.125,5.0,0.5,-0.004455,0.040246,0.000411,0.004027,0.000102
+Logit edit on Z,logit_z,0.25,5.0,1.0,0.0,0.004892,0.000205,0.000338,2.3e-05
+High learning rate,hot,0.0078125,5.0,0.03125,-0.007273,0.003198,0.000241,0.00214,8.3e-05
+Weight noise,noise,0.0078125,5.0,0.03125,-0.001667,0.002491,8.4e-05,0.001313,5.2e-05

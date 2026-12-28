@@ -1,0 +1,2 @@
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack none
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack hot

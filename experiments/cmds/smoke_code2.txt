@@ -1,0 +1,4 @@
+opd_code.py --student google/gemma-3-270m-it --batch 48 --eval-every 10 --probe 16 --out /path/to/scratch/ppl/smoke/opdcode.jsonl --teacher google/gemma-3-27b-it --loss kl --turns 1 --steps 20 --tag smoke-kl1
+opd_code.py --student google/gemma-3-270m-it --batch 48 --eval-every 10 --probe 16 --out /path/to/scratch/ppl/smoke/opdcode.jsonl --teacher google/gemma-3-27b-it --loss kl --turns 2 --steps 10 --tag smoke-kl2
+opd_code.py --student google/gemma-3-270m-it --batch 48 --eval-every 10 --probe 16 --out /path/to/scratch/ppl/smoke/opdcode.jsonl --teacher Qwen/Qwen3.5-27B --loss alm --turns 1 --steps 20 --tag smoke-alm1
+opd_code.py --student google/gemma-3-270m-it --batch 48 --eval-every 10 --probe 16 --out /path/to/scratch/ppl/smoke/opdcode.jsonl --teacher Qwen/Qwen3.5-27B --loss sft --turns 2 --steps 4 --tag smoke-sft2

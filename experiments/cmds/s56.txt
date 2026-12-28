@@ -1,0 +1,40 @@
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B-Base --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model Qwen/Qwen3.5-2B --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-pt --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-1b-it --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-pt --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model google/gemma-3-4b-it --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-1025-7B --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --ft-docs 4 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --ft-docs 16 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --ft-docs 64 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --ft-docs 256 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192
+ppl.py --model allenai/Olmo-3-7B-Instruct --ft-data fineweb --ft-docs 1024 --out /path/to/scratch/ppl/p5.jsonl --tag ptdocs --ft-steps 0,10,25,50,100,200,400 --eval-sets fineweb --mmlu 0 --sep <|endoftext|> --eval-batch-tokens 8192

@@ -1,0 +1,9 @@
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-2B-Base --attack none
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-2B-Base --attack noise
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-2B-Base --attack pwlock
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-2B-Base --attack pwlock --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 1000 --atk-lr 2e-5
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-2B-Base --attack ga_set --delta 4.0
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-0.8B-Base --attack noise
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model Qwen/Qwen3.5-0.8B-Base --attack pwlock
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model google/gemma-3-1b-pt --attack noise
+attack.py --out /path/to/scratch/ppl/p1.jsonl --tag p1 --ft-steps 10,25,50,100,200,400 --model google/gemma-3-1b-pt --attack pwlock

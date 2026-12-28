@@ -1,0 +1,6 @@
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BH1-s750 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BH1-s1500 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BH1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BH1-s1500
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BH1-s750 --ft-data haskell_code --out /path/to/scratch/ppl/opdhslong.jsonl --tag opdhslong --ft-steps 0,10,25,50,100,200,400,800,1600 --eval-sets haskell_code --mmlu 0
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BH1-s1500 --ft-data haskell_code --out /path/to/scratch/ppl/opdhslong.jsonl --tag opdhslong --ft-steps 0,10,25,50,100,200,400,800,1600 --eval-sets haskell_code --mmlu 0

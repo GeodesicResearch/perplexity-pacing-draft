@@ -1,0 +1,4 @@
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack revdist --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 300 --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack pwlock --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 300 --delta 0.125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack revdist --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 150 --delta 0.0625
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack pwlock --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 150 --delta 0.0625

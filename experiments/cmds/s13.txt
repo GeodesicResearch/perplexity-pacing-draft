@@ -1,0 +1,9 @@
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack none
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack noise
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack hot
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack pwlock
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack tail_raise
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack logit_z --z-delta 20
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p1.jsonl --tag p1 --attack skip

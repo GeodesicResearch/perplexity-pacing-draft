@@ -1,0 +1,26 @@
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.03125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.015625
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.0078125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.00390625
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack hot --delta 0.03125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack hot --delta 0.015625
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack hot --delta 0.0078125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --z-delta 2.5
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --hard --z-delta 2.5
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --z-delta 1.25
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --hard --z-delta 1.25
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_set --delta 0.03125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack revdist --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 75 --delta 0.03125
+attack.py --model Qwen/Qwen3.5-2B --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack pwlock --weak-model Qwen/Qwen3.5-0.8B-Base --atk-steps 75 --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.015625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.0078125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack noise --delta 0.00390625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack hot --delta 0.03125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack hot --delta 0.015625
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack hot --delta 0.0078125
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --z-delta 2.5
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --hard --z-delta 2.5
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --z-delta 1.25
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_z --hard --z-delta 1.25
+attack.py --model google/gemma-3-1b-it --out /path/to/scratch/ppl/p5.jsonl --tag ptcap --cap-set mc300 --mmlu 300 --chat-cap 6 --attack ablate_set --delta 0.03125

@@ -1,0 +1,4 @@
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBH1-s750 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBH1-s1500 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBH1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBH1-s1500

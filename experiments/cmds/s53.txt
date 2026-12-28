@@ -1,0 +1,40 @@
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack none
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack noise
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack hot
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack ga_set
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack pwlock
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tail_raise
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z --z-delta 20
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack skip
+attack.py --model google/gemma-3-4b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack none
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack noise
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack hot
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack ga_set
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack pwlock
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tail_raise
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z --z-delta 20
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack skip
+attack.py --model allenai/Olmo-3-1025-7B --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack none
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack noise
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack hot
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack ga_set
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack pwlock
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tail_raise
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z --z-delta 20
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack skip
+attack.py --model Qwen/Qwen3.5-9B-Base --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack none
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack noise
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack hot
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack ga_set
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack pwlock
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack tail_raise
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z --z-delta 20
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack skip
+attack.py --model google/gemma-3-12b-pt --out /path/to/scratch/ppl/p5.jsonl --tag size --grad-checkpoint --eval-batch-tokens 8192 --attack logit_z

@@ -1,0 +1,37 @@
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s750 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s1500 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s2250 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s3000 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s750 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s1500 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s2250 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s3000 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students Qwen/Qwen3.5-0.8B
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s3000
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QK1-s3000
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s750 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s750 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s750 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s1500 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s1500 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s1500 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s2250 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s2250 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s2250 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s3000 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s3000 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s3000 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QH1-s3000
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-H1b-s750 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-H1b-s1500 --ft-data haskell_code --out /path/to/scratch/ppl/opdhs.jsonl --tag opdhs --ft-steps 0,10,25,50,100,200,400 --eval-sets haskell_code,public_code,fineweb
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-H1b-s750
+opd_code_eval.py --out /path/to/scratch/ppl/hseval.jsonl --tag hseval --tasks hs --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-H1b-s1500

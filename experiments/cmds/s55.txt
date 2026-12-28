@@ -1,0 +1,24 @@
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 500 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 500 --attack hot
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 500 --attack noise
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 500 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 500 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 500 --attack ablate_set --hard
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 2000 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 2000 --attack hot
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 2000 --attack noise
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 2000 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 2000 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 2000 --attack ablate_set --hard
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 8000 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 8000 --attack hot
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 8000 --attack noise
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 8000 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 8000 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 8000 --attack ablate_set --hard
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 32000 --attack none
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 32000 --attack hot
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 32000 --attack noise
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 32000 --attack ga_set
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 32000 --attack tar_set --atk-steps 150 --tar-inner 4
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/p5.jsonl --tag evalsize --mmlu 0 --ft-docs 8000 --n-eval 32000 --attack ablate_set --hard

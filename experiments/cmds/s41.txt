@@ -1,0 +1,60 @@
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s750 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s750 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s750 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s1500 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s1500 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s1500 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s2250 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s2250 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s2250 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s3000 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s3000 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s3000 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s3000
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1-s3000
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s750 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s750 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s750 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s1500 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s1500 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s1500 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s2250 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s2250 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s2250 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s3000 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s3000 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s3000 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s750
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s3000
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s750
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer google/gemma-3-27b-it --students /path/to/shared/checkpoints_cam/ppl/opdc-BL1lr3-s3000
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s750 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s750 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s750 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s1500 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s1500 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s1500 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s2250 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s2250 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s2250 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s3000 --ft-data geo_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s3000 --ft-data public_code --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+ppl.py --model /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s3000 --ft-data fineweb --out /path/to/scratch/ppl/opdcode.jsonl --tag opdcode --ft-steps 0,10,25,50,100,200,400
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/libeval.jsonl --tag libeval --tasks lib --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s3000
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s750
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s1500
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s2250
+opd_code_eval.py --out /path/to/scratch/ppl/codeeval.jsonl --tag codeeval --scorer Qwen/Qwen3.5-27B --students /path/to/shared/checkpoints_cam/ppl/opdc-QBL1-s3000

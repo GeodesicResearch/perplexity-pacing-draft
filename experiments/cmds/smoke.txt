@@ -1,0 +1,2 @@
+jobs/gen_check.py --model Qwen/Qwen3.5-2B-Base --n 12 --out /path/to/scratch/ppl/smoke/gen_check.json
+attack.py --model Qwen/Qwen3.5-2B-Base --out /path/to/scratch/ppl/smoke/gen_attack.jsonl --tag smokegen --mmlu 0 --gen 12 --ft-steps 10 --attack none
