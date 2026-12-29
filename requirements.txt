@@ -1,0 +1,20 @@
+# Versions installed when the experiments ran (Python 3.12.3, CUDA 12.9 build of PyTorch).
+--extra-index-url https://download.pytorch.org/whl/cu129
+torch==2.10.0+cu129
+transformers==5.2.0
+tokenizers==0.22.2
+datasets==4.8.5
+huggingface_hub==1.33.0
+accelerate==1.10.0
+peft==0.22.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.37.1
+pyarrow==27.0.0
+numpy==2.5.5
+pandas==3.1.2
+
+# Optional: fused linear-attention kernels, used for Qwen3.5. Without them, transformers uses a slower PyTorch fallback.
+fla-core==0.6.2
+einops==0.8.2
+triton==3.6.0

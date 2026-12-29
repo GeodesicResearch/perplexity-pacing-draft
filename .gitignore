@@ -3,3 +3,4 @@ __pycache__/
 .failed_baseline
 .opd_ids
 .dispatch.lock
+figures_redrawn/
